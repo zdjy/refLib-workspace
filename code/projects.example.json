@@ -2,8 +2,16 @@
   "$schema": "./projects.schema.json",
   "version": 1,
   "workspace": {
-    "name": "Ai Workspace"
+    "name": "refLib"
   },
-  "projects": [],
-  "roles": []
+  "roles": [],
+  "projects": [
+    {
+      "id": "reflib-app",
+      "name": "reflib-app",
+      "path": "../reflib-app",
+      "repo": "https://github.com/zdjy/refLib.git",
+      "defaultBranch": "main"
+    }
+  ]
 }

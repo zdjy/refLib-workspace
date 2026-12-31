@@ -6,7 +6,7 @@ date: '2026-09-17'
 status: 使用指南
 lifecycle: current
 kind: guide
-owner: Workspace维护者
+owner: refLib维护者
 updated: 2026-12-09
 tags:
   - 工作空间
@@ -84,7 +84,7 @@ npm run dev
   "$schema": "./projects.schema.json",
   "version": 1,
   "workspace": {
-    "name": "Ai Workspace"
+    "name": "refLib"
   },
   "roles": ["PM", "QA"],
   "projects": [
